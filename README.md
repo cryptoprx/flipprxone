@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.png" alt="fONE Wallet — One Passkey Wallet. Seven Chains. Zero Custody." width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
+<img src="images/fone-banner-v25.png" alt="fONE Wallet — One Passkey Wallet. Seven Chains. Zero Custody." width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
 
 <img src="images/flipicon.png" alt="fONE Wallet Logo" width="100" style="margin-bottom: 12px;" />
 
@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td width="68%">
+<td width="56%">
 
 ## What is fONE Wallet?
 
@@ -39,10 +39,10 @@ Your recovery phrase and private signing keys never leave your device. Want to e
 - **Built-In Super-App Suite** — Native XLS-20 NFT Marketplace, MEV-protected XRPL DEX & AMM swaps, Pulse & NFT Pulse, Account Lab PRO, Offline Cold Signer, and more.
 
 </td>
-<td width="32%" align="center">
-  <img src="images/hero.png" alt="fONE Wallet Dashboard" width="100%" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);" />
+<td width="44%" align="center">
+  <img src="images/fone-dashboard-live.png" alt="fONE Wallet Live Multi-Chain Dashboard" width="100%" />
   <br>
-  <i><small>fONE Wallet Unified Multi-Chain Dashboard</small></i>
+  <i><small>Live fONE Wallet 7-Chain Dashboard (Demo Mode)</small></i>
 </td>
 </tr>
 </table>
@@ -168,7 +168,7 @@ Optional in-wallet swaps, XRPL NFT trades, escrows, and checks automatically dis
 
 <br/>
 
-<img src="images/CROAKWORKS.png" alt="CROAKWORKS" width="170" style="margin-top: 12px;"/>
+<img src="images/croakworks-pill.png" alt="CROAKWORKS" width="170" style="margin-top: 12px;"/>
 
 © 2026 **CROAKWORKS** — fONE Wallet (FLIPPRX ONE). All Rights Reserved.
 

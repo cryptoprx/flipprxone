@@ -1,6 +1,6 @@
 # Welcome to fONE Wallet (FLIPPRX ONE) Wiki
 
-![fONE Wallet Banner](../images/banner.png)
+![fONE Wallet Banner](../images/fone-banner-v25.png)
 
 **fONE Wallet (FLIPPRX ONE)** is a non-custodial, post-quantum ready, **7-chain** Web3 wallet and DeFi ecosystem built by **[CROAKWORKS](https://croak.work)**. Manage **XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, and Robinhood Chain** from one unified interface — protected by **SnapTap Passkeys**, **Quantum Shield**, and **Offline Cold Signer** support.
 
