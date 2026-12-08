@@ -1,137 +1,115 @@
 # Changelog
 
-All notable changes to FLIPPRX ONE will be documented in this file.
+All notable user-facing updates to **fONE Wallet (FLIPPRX ONE)** by **CROAKWORKS** are documented in this file.
+
+> **Note:** This repository provides official consumer documentation and release notes. For published security verification reports, visit the **[CROAKWORKS Security & Audits Trust Center](https://flipprx.one/audits)**.
+
+---
+
+## [2.5.1] - 2026-12
+
+### Major Features & UX Upgrades
+- **0% Platform Fee on Standard Sends Across All 7 Chains** — Plain sends and receives on XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, and Robinhood Chain now carry a 0% platform fee (blockchain network fee only).
+- **Live Demo Mode & Unified fONE Wallet Branding** — Explore the full wallet interface immediately with zero setup, backed by a 3-phase clarity overhaul, unified design system, and dedicated About page (`/about`).
+- **Bitcoin & Dogecoin Protocol Overhaul** — Upgraded Bitcoin with dual-address Taproot (`bc1p`) + Native SegWit (`bc1q`) savings management, Replace-By-Fee (RBF), enhanced Ordinals & Runes transfers, and UTXO artifact shielding, alongside Dogecoin Core 1.14.x parity.
+- **FLIPPRX Marketplace Pro UX** — Introduced a 5-phase marketplace upgrade featuring a Split-Screen Pro Terminal, Floating Floor Sweep Dock (batch-buy up to 8 listings), refined 3D FLIP Deck & Holo Showcase, and faster social share previews.
+- **Quick Tips System Across All 42 Screens** — Added contextual HelpTip popovers, CoachTip guidance cards, and a Settings toggle so newcomers and power users can learn any screen inline.
+- **fONE Notify & Minimal Loader** — Replaced third-party toasts with the native animated **fONE Notify** notification system and a sleek squared `BlockchainGridLoader`.
+- **Pulse & NFT Pulse Intelligence** — Upgraded live token/NFT market feeds, issuer token inspector, and compact 7-chain **Quick Receive** dropdown.
+- **Live AMM Pool Analytics** — Improved 24h volume, APR, live supply, and multi-hop swap route metrics in Stats.
+
+### Security & Verification
+- **CW-AUD-2026-14 Security Audit (0 Findings)** — Published the 3-wave full-codebase v2.5.1 verification dossier to the Trust Center (`/audits`), covering swap quote integrity, Guardian multi-sig hardening, vault memory cleanup, and Bitcoin/Rune/Ordinal transaction safety.
+
+---
+
+## [2.5.0] - 2026-12
+
+### Major Features
+- **Full Ethereum Mainnet Parity (7-Chain Expansion)** — Added native Ethereum Mainnet (`ETH`, ERC-20 tokens, ParaSwap DEX aggregation, EIP-681 QR/POS, 1-click SimpleSwap Auto-Pay, Cold Signer, and ERC-20 approval revoker) unified inside **Settings → Wallets & Networks** alongside Base and Robinhood Chain.
+- **MIMO v4 Hybrid Post-Quantum Messaging** — Upgraded on-chain encrypted chat to **NIST ML-KEM-768 + ECDH** hybrid encryption with both free **Burner Testnet** and permanent **Mainnet** direct/group messaging.
+- **Post-Quantum Readiness & Quantum Shield** — Added **Quantum Shield** inside Wallet Guard to audit cross-chain quantum exposure, provision **ML-DSA-65 / ML-KEM-768** post-quantum keys, default new wallets to **24-word BIP-39** recovery phrases, and enable **Bitcoin Native SegWit (`bc1q`)** quantum-shielded savings addresses.
+- **fONE Browser Extension v2.2.0** — Published the post-quantum ready Manifest V3 Chromium browser extension (`/extension`) with SHA-256 verification.
+- **Live On-Chain EVM NFT Reveal Refresh** — Automatic detection and 1-tap on-chain metadata refresh for newly revealed Ethereum, Base, and Robinhood NFTs.
+- **PermaTell POMP Integration (`/pomp`)** — Create, discover, share, and claim permanent Arweave/AO collectible badges directly inside the wallet.
+- **CW-AUD-2026-13 Security Audit (0 Findings)** — Completed and published the 5-wave post-quantum and multi-chain security verification dossier.
+
+---
+
+## [2.4.0] - 2026-11
+
+### Major Features & Security
+- **Offline Air-Gapped Cold Signer (`/cold-signer`)** — Sign XRPL, Solana, Ethereum, and Base transactions completely offline via QR codes on a dedicated air-gapped device.
+- **MEV Shield (Anti-Sandwich Protection)** — Enabled by default on XRPL swaps with `0.05%` exact-spot slippage, all-or-nothing execution, priority queue routing, and 1-click split swaps for high-impact trades.
+- **Permanent `XRP/FLIPPRX` LP Burn Vault** — Burn `FLIPPRX-LP` tokens permanently to the verifiable blackholed burn vault with live locked-liquidity percentage and explorer verification.
+- **Account Lab (PRO)** — Unified advanced account controller for XRPL flags/issuer/RegularKey/Blackhole Wizard, Solana empty-account SOL rent reclaim & delegate revocation, and EVM ERC-20 approval revocation.
+- **Inline NFT Negotiation & Marketplace Deal Cards** — Negotiate NFT offers directly inside Marketplace cards over MIMO E2EE with clickable "Go to NFT" deal cards.
+- **Wallet Guard Security Alerts** — Redesigned dark-theme security notifications, anti-vanity address-poisoning detection, and pre-sign swap simulation shields.
+- **CW-AUD-2026-12 Security Audit (0 Findings)** — Published the 6-wave full-codebase security verification dossier.
+
+---
+
+## [2.1.0 – 2.3.0] - 2026-06 to 2026-10
+
+### Added & Improved
+- **XRPL XLS-56 Atomic Batching** — Bundled multi-step operations (such as trustline creation + swap) into single-approval atomic execution.
+- **Token Access & Trustline Doctor** — 0-platform-fee trustline manager to safely add tokens and reclaim `0.2 XRP` owner reserves.
+- **4-Tier Dual-Asset Fee Discounts** — Expanded platform fee discounts to FLIPPRX token holders (`10M+` VIP Exempt, `5M+` Tier 2, `1M+` Tier 1) alongside NFT and Bond exemptions.
+- **XLS-20 Offer Expirations** — Dedicated listing modal with `24h`, `3d`, `7d`, `30d`, custom, and open-ended expiration presets plus 1-tap expired-offer reserve reclaim.
+- **Multi-Chain Block Explorer (`/explorer`) & Ecosystem Stats (`/stats`)** — Universal search across addresses, tx hashes, NFTokenIDs, tokens, and live AMM pool metrics.
+- **Continuous Security Audits** — Published `CW-AUD-2026-10` and `CW-AUD-2026-11` zero-findings verification reports.
+
+---
 
 ## [2.0.0] - 2026-04-20
 
-### 🔥 Major - The Architecture Ecosystem Update
-- **Unified SPA Hub** - Completely migrated the wallet into a seamless Single Page Application. No more hard page reloads.
-- **The fApp Ecosystem** - Introduced native Mini-dApps integrated purely into the wallet dashboard avoiding third-party routing.
-- **FLIPPRX Marketplace SPA Integration** - Marketplace now runs entirely inside the wallet as an fApp, providing ultra-smooth bid/ask execution.
-- **Glassmorphic Redesign** - Purged all legacy brutalist CSS in favor of a sleek translucent `glass-card` design pattern affecting everything from NFT Cards to the central Dashboard.
-- **Zero Backend Required** - Successfully removed all legacy PostgreSQL and Prisma architecture (specifically offboarding legacy minting) to embrace 100% XRPL on-chain dependency.
-- **Domain Depot Viewer** - Upgraded the domain system to scan and route strictly via the native `Domain` field in the user's `AccountRoot` on the ledger.
-- **Full SnapTap Prioritization** - Shifted documentation and user onboarding to exclusively emphasize WebAuthn KMS (FaceID/TouchID) creation over legacy 12-word seeds.
+### The Unified SPA & Ecosystem Overhaul
+- **Unified Single Page Application** — Seamless navigation across dashboard, swaps, NFTs, MIMO, and fApps with zero hard page reloads.
+- **The fApp Ecosystem** — Launched native in-wallet Mini-dApps including FLIPPRX Marketplace, Encrypted Notes, Payment Checks, Scheduled Send (Escrow), and Guardian Recovery.
+- **Multi-Chain Expansion** — Streamlined multi-chain derivation covering XRPL, Solana, Bitcoin (Taproot), Dogecoin, Base, and Robinhood Chain with UTXO digital-artifact shielding.
+- **Anti-Clipper Paste Protection** — Visual address verification on paste to guard against clipboard-hijacking malware.
 
 ---
 
 ## [1.4.0] - 2026-02-27
 
-### 🎯 Added - UX Improvements
-- **Recent Recipients** - Last 3 addresses shown as quick-tap chips on Send (XRP + Solana)
-- **One-Tap QR Receive** - Dashboard button opens compact QR modal for current network address
-- **MAX Send Button** - Auto-fills maximum sendable balance (reserves 10 XRP for account reserve)
-- **Live USD Equivalent** - Real-time dollar value shown while typing send amounts
-- **Transaction Receipts** - Copy formatted receipt (amount, destination, tx hash) after sending
-- **Network Indicator Badge** - Persistent pill with pulse dot showing active blockchain
-- **Swipe Tab Navigation** - Swipe left/right on mobile to navigate between tabs
-- **Smart Notifications** - Success auto-dismisses in 3s, errors stay for 8s
-
-### 🎨 Enhanced - Styling & Polish
-- **Active Tab Glow** - Pulsing green shadow on selected tab
-- **Balance Shimmer Loading** - Skeleton placeholders while balances load
-- **Animated Numbers** - Smooth counting animation on total USD value changes
-- **Balance Flash** - Green flash on successful balance refresh
-- **Button Tap Feedback** - `active:scale-95` on all buttons for mobile feel
-- **Input Focus Glow** - Green halo on focused input fields
-- **Glass Card Dark Mode** - Backdrop-blur and subtle glow in dark mode
-- **Modal Backdrop Blur** - Upgraded overlay with blur effect
-- **Update Toast** - Compact bottom notification replaces aggressive modal
+### Added & Enhanced
+- **UX Polish** — Recent Recipients chips, one-tap QR Receive, MAX Send with automatic reserve protection, live USD equivalents, shareable Transaction Receipts, persistent Network Badge, and swipe tab navigation.
+- **Visual Enhancements** — Balance shimmer placeholders, animated number transitions, glassmorphic dark mode, and non-intrusive update toasts.
 
 ---
 
 ## [1.3.0] - 2026-02-27
 
-### 🔒 Added - Security Hardening
-- **Server-Side Input Validation** - All 14 API routes hardened with strict input validation
-- **DApp Transaction Approval** - Transactions from connected dApps require explicit user approval
-- **Clipboard Hijack Protection** - Visual confirmation toast on all address paste events
-- **Auto-Lock / Session Timeout** - Wallet locks after inactivity period for safety
-- **Address Book Sanitization** - Contact names stripped of HTML tags and length-limited
-- **Wallet Version System** - Centralized `WALLET_VERSION` constant with changelog notifications
-
-### 🚀 Added - Multi-Chain Expansion
-- **Solana Mainnet** - Full send, receive, and SPL token support
-- **Bitcoin Support** - Bitcoin wallet activation and transactions (preview)
-- **Network Switcher** - Seamless switching between XRPL, Solana, Supra, and Bitcoin
+### Added
+- **Security Hardening** — Explicit dApp transaction approval prompts, clipboard hijack warnings, automatic inactivity lock, and Address Book sanitization.
+- **Multi-Chain Expansion** — Added Solana Mainnet (SOL + SPL) and Bitcoin preview alongside XRPL.
 
 ---
 
 ## [1.2.0] - 2024-12-31
 
-### 🌍 Added - Bilingual Support
-- **Complete Spanish Language Support** - 350+ translation keys covering entire UI
-- **Real-time Language Switching** - Toggle between English and Spanish in Settings
-- **Persistent Language Preference** - User choice saved in localStorage
-- **Event-Driven Updates** - All components update instantly on language change
-- **Comprehensive Coverage** - All features translated:
-  - Main navigation and settings
-  - Balance display and transaction forms
-  - NFT gallery and search (including incoming transfers)
-  - Exchange forms (Buy/Sell and Swap)
-  - Transaction history and status tracking
-  - Domains manager and MIMO messenger
-  - LP trading and swap modules
-  - Trustline management
-  - DApp connections
-
-### 🔧 Fixed - Security & UX Improvements
-- **Import Errors** - Fixed duplicate icon imports across multiple components
-- **Component Structure** - Resolved JSX syntax errors in NFTSearch and ExchangeForm
-- **Missing Imports** - Added missing useLanguage hooks to all components
-- **Code Quality** - Cleaned up duplicate code and improved maintainability
-
-### 🎨 Enhanced
-- **NFT Search** - Added "Check NFT for Incoming Transfer" feature
-- **Exchange Forms** - Improved form labels and validation messages
-- **Transaction Status** - Enhanced empty state messages
-- **Address Validation** - Real-time crypto address format verification
+### Added
+- **Bilingual Support** — Full English and Spanish localization with real-time language switching across navigation, balances, swaps, NFTs, MIMO, and settings.
+- **NFT & Validation Enhancements** — Incoming NFT transfer lookup and real-time multi-chain address format validation.
 
 ---
 
 ## [1.1.0] - 2024-12
 
-### 🚀 Added
-- **Changelly Exchange Integration** - Buy and sell crypto with fiat
-- **NFT Pack System** - Purchase and reveal collectible NFT packs
-- **Domain Manager** - 2MCLUB domain claiming for 2M+ FLIPPRX holders
-- **Transaction Status Tracking** - Monitor exchange and swap transactions
-- **Address Validation** - Real-time validation for multiple blockchain addresses
-
-### 🔧 Improved
-- **LP Trading** - Enhanced NFT authorization checks
-- **Trustline Manager** - Added support for LP tokens (ECP, JNT, MFLIP)
-- **NFT Gallery** - Improved metadata display and image loading
-- **MIMO Messenger** - Enhanced notification system
+### Added
+- **Fiat & Cross-Chain Exchange** — Integrated fiat on/off ramp and cross-chain exchange status tracking.
+- **Domains Manager** — Claim and manage `.flipprx` 2MCLUB on-chain domains.
+- **LP Token Support** — Added ecosystem AMM liquidity pool token tracking (`ECP`, `JNT`, `MFLIP`).
 
 ---
 
 ## [1.0.0] - 2024-11
 
-### 🎉 Initial Release
-- **SnapTap WebAuth** - Revolutionary dual-key NFC/biometric security
-- **Multi-Chain Support** - XRPL, Supra, and Coreum integration
-- **Tiered Transaction Fees** - Reduced fees for NFT holders
-- **LP Trading** - NFT-authorized liquidity pools
-- **NFT Gallery** - Complete collection management
-- **MIMO Messenger** - Encrypted on-chain messaging
-- **DApp Connector** - Connect to XRPL dApps
-- **Transaction History** - Complete audit trail
-- **Trustline Manager** - Easy token management
-- **Sound Effects** - Enhanced user experience
+### Initial Release
+- **SnapTap WebAuthn Security** — Biometric and NFC hardware-backed authentication.
+- **Core XRPL Wallet** — Send/receive, tiered NFT holder fee discounts, LP trading, NFT gallery, MIMO encrypted on-chain messaging, transaction history, and trustline management.
 
 ---
 
-## Upcoming Features
-
-### 🔄 In Development
-- Mobile app (PWA) optimization
-- Additional Solana DeFi integrations
-- Enhanced NFT marketplace features
-- Advanced trading tools and charting
-- Portfolio analytics dashboard
-- Multi-language expansion beyond English/Spanish
-
----
-
-**For detailed technical changes, see the [commit history](https://github.com/cryptoprx/flipprxwallet/commits/main)**
+**Launch fONE Wallet:** [https://flipprx.one](https://flipprx.one) • **Trust Center:** [https://flipprx.one/audits](https://flipprx.one/audits) • **Support:** `admin@croak.work`

@@ -1,46 +1,53 @@
-# Welcome to FLIPPRX ONE Wallet (fONE) Wiki
+# Welcome to fONE Wallet (FLIPPRX ONE) Wiki
 
-![FLIPPRX ONE Banner](../images/banner.png)
+![fONE Wallet Banner](../images/banner.png)
 
-**FLIPPRX ONE Wallet (fONE)** is a next-generation, browser-native self-custodial wallet ecosystem. Featuring a unified glassmorphic Single Page Application (`SPA`) architecture, it supports the XRPL, Solana, and Bitcoin ledgers simultaneously—secured by **SnapTap WebAuth KMS**.
-
----
-
-## 🚀 Quick Links
-
-- **[Getting Started](Getting-Started)** - Enter the wallet in seconds. Zero registration.
-- **[FAQ](FAQ)** - Find quick answers to common questions.
-- **[Security & SnapTap](Security)** - Learn exactly how your biometrics protect your funds.
+**fONE Wallet (FLIPPRX ONE)** is a non-custodial, post-quantum ready, **7-chain** Web3 wallet and DeFi ecosystem built by **[CROAKWORKS](https://croak.work)**. Manage **XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, and Robinhood Chain** from one unified interface — protected by **SnapTap Passkeys**, **Quantum Shield**, and **Offline Cold Signer** support.
 
 ---
 
-## 📖 What is the FLIPPRX Ecosystem?
+## Quick Links
 
-FLIPPRX is not just a ledger interface. It is a full ecosystem that abstracts DeFi into a suite of native **Mini-dApps (fApps)** accessible from a unified dashboard.
-
-- 🔐 **SnapTap WebAuth KMS** - Ditch the 12-word seeds for biometric encryption.
-- 🌐 **Multi-Chain Native** - Manage XRPL, Solana (SPL), and Bitcoin (BTC Native SegWit).
-- 🎨 **FLIPPRX Marketplace** - Discover, buy, and sell official FLIPPRX NFTs natively.
-- 💬 **Advanced XRPL Tools** - Use Payment Checks, Escrows (Scheduled Sends), and Domains seamlessly.
-- 🛡️ **Encryption Suite** - Secure your physical life with Encrypted Notes and Guardian Recovery.
+- **[Getting Started](Getting-Started)** — Launch in seconds, try Live Demo Mode, set up SnapTap Passkeys or a 24-word vault, and fund your wallet.
+- **[Security & Post-Quantum Architecture](Security)** — How self-custody, SnapTap Passkeys, Quantum Shield (ML-DSA-65 / ML-KEM-768), MIMO v4, MEV Shield, Cold Signer, and Guardian Recovery protect your assets.
+- **[Frequently Asked Questions (FAQ)](FAQ)** — Answers on 7-chain support, 0% send fees, EVM NFT reveals, Browser Extension, Mobile app, and troubleshooting.
 
 ---
 
-## 🔗 Important Links
+## What is the fONE Ecosystem?
 
-- 🌐 **Live Wallet**: [flipprx.one](https://flipprx.one)
-- 🐦 **Twitter**: [@_flipprx_](https://twitter.com/_flipprx_)
-- 💬 **Telegram**: [t.me/flipprx](https://t.me/flipprx)
-- 📧 **Support**: admin@croak.work
+fONE Wallet brings multi-chain portfolio management, DEX/AMM trading, NFTs, encrypted messaging, and **25+ native fApps** together under one roof:
+
+- **7 Native Blockchains** — XRPL, Ethereum, Solana, Base, Bitcoin (`bc1p` Taproot + `bc1q` Native SegWit savings), Dogecoin, and Robinhood Chain derived from one 24-word master seed.
+- **0% Platform Fee on Standard Sends** — Plain sends and receives across all 7 networks pay only standard blockchain network/gas fees.
+- **SnapTap Passkeys & Quantum Shield** — Biometric WebAuthn/NFC security paired with NIST ML-DSA-65 & ML-KEM-768 post-quantum readiness.
+- **MEV Shield & Pro Trading** — Anti-sandwich XRPL DEX/AMM swaps, Jupiter (Solana), ParaSwap (Ethereum & Base), SimpleSwap cross-chain swaps, fiat Buy/Sell, and permanent `XRP/FLIPPRX` LP burns.
+- **FLIPPRX Marketplace & Multi-Chain NFTs** — 3D FLIP Deck, Holo Showcase, Split-Screen Pro Terminal, Floor Sweep Dock, Deal Radar, live on-chain EVM reveal refresh, and PermaTell POMP badges.
+- **MIMO v4 Hybrid Post-Quantum Messenger** — Serverless, wallet-to-wallet encrypted chat over XRPL memos with free Burner Testnet, permanent Mainnet rooms, and inline NFT negotiation.
+- **Cross-Platform Access** — Web App ([flipprx.one](https://flipprx.one)), Chromium Browser Extension v2.2.0 ([flipprx.one/extension](https://flipprx.one/extension)), Android Mobile App ([flipprx.one/fone](https://flipprx.one/fone)), and Offline Air-Gapped Cold Signer ([flipprx.one/cold-signer](https://flipprx.one/cold-signer)).
 
 ---
 
-## ⚠️ Security Notice
+## Official Links
 
-**FLIPPRX is fully self-custodial:**
-- You alone control your private keys via your device's Secure Enclave.
-- We have no backend servers processing your keys.
-- **We cannot recover lost keys if your device is permanently destroyed and no Guardians are set.**
-- Always enable SnapTap and Guardian Multi-Sig for maximum security.
+- **fONE Web App:** [flipprx.one](https://flipprx.one)
+- **About fONE:** [flipprx.one/about](https://flipprx.one/about)
+- **Security & Audits Trust Center:** [flipprx.one/audits](https://flipprx.one/audits)
+- **Browser Extension (Chromium):** [flipprx.one/extension](https://flipprx.one/extension)
+- **Android Mobile App:** [flipprx.one/fone](https://flipprx.one/fone) · [Mobile Documentation](https://github.com/cryptoprx/fone-mobile)
+- **Ecosystem Portal:** [flipprx.xyz](https://flipprx.xyz)
+- **Built by CROAKWORKS:** [croak.work](https://croak.work)
+- **X (FLIPPRX / fONE):** [@_FLIPPRX_](https://x.com/_FLIPPRX_) · **X (CROAKWORKS):** [@croakworks](https://x.com/croakworks)
+- **Telegram Community:** [t.me/fonewallet](https://t.me/fonewallet)
+- **Support Email:** `admin@croak.work`
 
-**Built with ❤️ for the Web3 Community**
+---
+
+## Security Notice
+
+**fONE Wallet is 100% self-custodial:**
+- Your raw recovery phrase and private signing keys never leave your device.
+- No member of CROAKWORKS or FLIPPRX will ever ask for your recovery phrase, family seed, or backup password.
+- Always write down your **24-word recovery phrase** offline and consider configuring **Guardian Multi-Sig Recovery** for added resilience.
+
+**Built by [CROAKWORKS](https://croak.work)**

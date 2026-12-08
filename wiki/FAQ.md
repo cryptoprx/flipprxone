@@ -1,101 +1,106 @@
 # Frequently Asked Questions (FAQ)
 
-Common questions about the FLIPPRX Wallet ecosystem answered.
+Common questions about **fONE Wallet (FLIPPRX ONE)** answered.
 
 ---
 
-## 🌐 General Questions
+## General Questions
 
-### What is FLIPPRX ONE Wallet (fONE)?
+### What is fONE Wallet (FLIPPRX ONE)?
+**fONE Wallet** is a non-custodial, post-quantum ready, **7-chain** Web3 wallet and DeFi hub built by **[CROAKWORKS](https://croak.work)**. It unifies asset management across XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, and Robinhood Chain with native DEX/AMM swaps, an XLS-20 NFT Marketplace, MIMO v4 hybrid post-quantum messaging, an Offline Cold Signer, and 25+ native fApps.
 
-**FLIPPRX ONE** (fONE) is an advanced, non-custodial wallet ecosystem running entirely in your browser. It features multi-chain support (XRPL, Solana, Bitcoin), a unified UI of built-in Mini-dApps, and utilizes revolutionary SnapTap WebAuth security. 
+### Can I try fONE Wallet before creating an account?
+**Yes.** Visit **[flipprx.one](https://flipprx.one)** and launch **Live Demo Mode** to explore the dashboard, swap flows, marketplace, and fApps with zero signup or keys required.
 
-### Do I need to download an extension?
+### Is there a browser extension or mobile app?
+**Yes:**
+- **Web App (7 Chains):** **[flipprx.one](https://flipprx.one)** — runs directly in desktop and mobile browsers.
+- **fONE Browser Extension (v2.2.0):** Available for **Chromium browsers only** (Chrome, Brave, Edge, Opera, Vivaldi, Arc — Firefox is not supported) at **[flipprx.one/extension](https://flipprx.one/extension)** with SHA-256 verification.
+- **fONE Mobile (XRPL Super-App):** Android Beta APK live at **[flipprx.one/fone](https://flipprx.one/fone)** (Google Play and iOS App Store coming soon). See **[cryptoprx/fone-mobile](https://github.com/cryptoprx/fone-mobile)** for mobile docs.
 
-**No.** FLIPPRX runs directly in your secure browser context. There is no chrome extension to install, nor an app store application to download. Simply navigate to [flipprx.one](https://flipprx.one) on Desktop or Mobile, and the wallet mounts securely.
-
-### Is it free to use?
-
-Yes! The wallet and the internal fApps are entirely free. You are only responsible for the native blockchain network fees (e.g., standard minuscule XRP transaction drops or SOL gas fees).
-
-### Can FLIPPRX ONE access my funds?
-
-**No.** FLIPPRX is 100% self-custodial. We have zero backend tracking or centralized key storage. Your private keys are derived and encrypted locally on your device hardware. We cannot access your funds under any circumstances.
-
----
-
-## 🔐 Security Questions
-
-### What is SnapTap KMS?
-
-Traditional wallets rely on you physically writing down 12-to-24 random words perfectly (Seed Phrases). If you lose the paper, or a hacker finds it, your funds are gone.
-
-**SnapTap** is our Key Management System that uses the WebAuthn standard to seal your encryption keys inside your device's Secure Enclave (like Apple's FaceID or Windows Hello). To authorize a transaction or mount the wallet, you simply scan your face or fingerprint.
-
-### What if my device breaks or is stolen?
-
-Because SnapTap seals keys to the device hardware, if your device is permanently destroyed, the keys are lost. **However**, FLIPPRX includes an advanced **Account Recovery (Guardian)** fApp. You can designate trusted friends or secondary ledgers as "Guardians" (Multi-Sig). If you lose your phone, your Guardians can collectively authorize a transaction to move your funds safely to a new wallet.
-
-[Learn more about Security →](Security)
+### Can CROAKWORKS or FLIPPRX access or freeze my funds?
+**No.** fONE Wallet is 100% self-custodial. Your raw seed phrase and private keys never leave your device, and we cannot access, move, or freeze your on-chain funds under any circumstances.
 
 ---
 
-## 📱 The fApp Ecosystem
+## Fees & Discounts
 
-### What is a fApp?
-
-A **fApp** (FLIPPRX Mini-dApp) is an application built natively into the wallet's dashboard. Instead of connecting your wallet to hundreds of external, potentially malicious websites, we build the most useful DeFi tools directly into our interface.
-
-### How do I use the FLIPPRX Marketplace?
-
-Simply load the wallet, click the "Apps" tab, and open the "FLIPPRX Marketplace". Because it is a native fApp, you don't need to sign external permissions. You can instantly browse the NFT gallery, check live filtering and rarity statistics, and submit zero-fee bid/ask transactions safely. 
-
-### What are Encrypted Notes?
-
-Inside the Apps tab, you can access **Encrypted Notes**. Because we built military-grade cryptographic key generation for your money, we realized we could use the same keys to encrypt text. Write down passwords, contacts, or secrets, and your wallet will encrypt them. Only your biometric scan can decrypt and read them.
-
-### What are Payment Checks?
-
-Exclusive to the XRPL, the **Checks** fApp allows you to write a digital check to an address. Instead of sending funds directly (which forces them into the recipient's wallet), a Check sits on the ledger waiting for the recipient to "Cash" it. If they don't cash it, you can "Cancel" the check and take your funds back. 
+### What are the platform fees?
+- **Standard sends and receives across all 7 blockchains:** **0% platform fee** (you pay only the underlying blockchain network/gas fee).
+- **Wallet creation, XRPL Trustlines (`Token Access`), and `XRP/FLIPPRX` LP burns:** **0 platform fee**.
+- **Optional swaps, XRPL NFT trades, escrows, and checks:** Transparent tiered fees automatically discounted by optional FLIPPRX holdings:
+  - **VIP Exempt (0 XRP / 0%):** 10M+ FLIPPRX, a 1/1 FLIPPRX NFT, or a FLIPPRX Bond NFT (Taxon 3)
+  - **Tier 2 (0.025 XRP / 0.10%):** 5M+ FLIPPRX
+  - **Tier 1 (0.05 XRP / 0.20%):** 1M+ FLIPPRX or any standard FLIPPRX / verified community / Fork DAO NFT
+  - **Standard (0.075 XRP / 0.35%):** Below 1M FLIPPRX and no qualifying NFT
+- **MIMO Messaging:** `0.01 XRP` per Mainnet message; **Burner Testnet** is **Free (`0 XRP`)**.
 
 ---
 
-## 🌐 Multi-Chain Questions
+## Multi-Chain Questions
 
-### I want to use Solana. Do I need a new seed?
+### Which 7 blockchains are supported?
+1. **XRP Ledger (XRPL):** Native XRP, issued tokens (`FLIPPRX`, `RLUSD`, LP tokens, etc.), DEX & AMM swaps with MEV Shield, XLS-20 NFTs, Escrows, Checks, MIMO v4, Domains, Account Lab.
+2. **Ethereum (ETH):** Native ETH, ERC-20 tokens, ParaSwap DEX swaps, EIP-681 QR/POS, NFT gallery with live reveal refresh, Cold Signer, ERC-20 approval revoker.
+3. **Solana (SOL):** Native SOL, SPL & Token-2022 tokens, Jupiter DEX aggregation, Solana NFTs, empty-account SOL rent reclaim & delegate revoker.
+4. **Base:** Native ETH, ERC-20 tokens, ParaSwap DEX swaps, NFT gallery with live reveal refresh, Cold Signer, approval revoker.
+5. **Bitcoin (BTC):** Dual-address Taproot (`bc1p`) + Native SegWit (`bc1q`) savings vault, RBF fee bumping, Ordinals & Runes support with UTXO shielding.
+6. **Dogecoin (DOGE):** Native DOGE (Core 1.14.x compatible), DRC-20 tracking, Doginals gallery, UTXO shielding.
+7. **Robinhood Chain:** Native & ERC-20 transfers, NFT gallery with live reveal refresh, POS, explorer tracking.
 
-**No.** Your primary wallet mathematically derives your Solana (SOL) and Bitcoin (BTC) keypairs seamlessly. From the dashboard header, simply toggle the Network menu from XRPL to Solana. The dashboard will instantly restructure itself to show your SPL tokens and SOL balances, and the send/receive modal will adapt accordingly.
+### Do I need separate seeds for each blockchain?
+**No.** Your single **24-word BIP-39** master seed deterministically derives accounts for all 7 networks. Ethereum, Base, and Robinhood Chain share your unified `0x` EVM address, and you can toggle networks on or off anytime in **Settings → Wallets & Networks**.
 
-### Which chains are currently supported?
-
-1. **XRP Ledger (XRPL):** Full native support, trustlines, Escrows, Checks.
-2. **Solana (SOL):** Full native support, high-speed transfers, SPL tracking.
-3. **Bitcoin (BTC):** Native Segwit high-security store-of-value.
+### How do I use Bitcoin Taproot (`bc1p`) vs. Native SegWit (`bc1q`)?
+Inside the **Receive** modal on Bitcoin, you can switch between your default **Taproot (`bc1p`)** address (for Ordinals, Runes, and everyday BTC) and your **Native SegWit (`bc1q`)** quantum-shielded savings vault address.
 
 ---
 
-## 🔧 Troubleshooting
+## Security & Post-Quantum Questions
 
-### My balance isn't updating
+### What is SnapTap, and do I still get a recovery phrase?
+**SnapTap** binds your local encrypted vault to your device's FIDO2/WebAuthn hardware biometrics (Face ID, Touch ID, Windows Hello, or NFC card). Every new wallet also generates a **24-word BIP-39 recovery phrase** so you always retain an independent offline backup.
 
-1. Ensure your internet connection is active.
-2. We connect directly to public RPC nodes. If a node is heavily congested globally, balances might lag by a few seconds.
-3. Confirm you are toggled to the correct Network in the top-right corner.
+### What are Quantum Shield and MIMO v4?
+- **Quantum Shield** (inside **Wallet Guard**) audits quantum exposure across all 7 networks, provisions **NIST ML-DSA-65 & ML-KEM-768** post-quantum keys (`PQ Keys Ready`), and guides Bitcoin `bc1q` savings vault usage.
+- **MIMO v4** upgrades on-chain encrypted wallet-to-wallet messaging to **ML-KEM-768 + ECDH** hybrid post-quantum encryption.
 
-### Transaction Failed
+### What is MEV Shield, and why did my XRPL swap cancel with `tecKILLED`?
+**MEV Shield** is ON by default for XRPL swaps to defeat front-running sandwich bots. It uses `0.05%` exact-spot tolerance and all-or-nothing execution (`tfFillOrKill`). If a bot moves the pool price past your limit before execution, XRPL automatically cancels your swap (`tecKILLED`) with **0 funds spent**. Simply let the quote refresh and retry — or for large trades, tap **Split into 2×–4× Protected Swaps**.
 
-Common reasons:
-- **Insufficient Base Reserve (XRPL):** XRPL requires 1 XRP permanently locked to activate an account.
-- **Insufficient Trustline Reserve:** Adding a custom token or NFT requires locking an additional 0.2 XRP per item.
-- **Invalid Address:** Ensure the destination exists on the correct chain (You cannot send SOL to an XRPL address).
+### How does the Offline Cold Signer work?
+Open **[flipprx.one/cold-signer](https://flipprx.one/cold-signer)** on a dedicated offline device to sign XRPL, Solana, Ethereum, and Base transactions via QR codes without exposing private keys to the internet.
 
-### I forgot my WebAuth PIN / Biometrics failed
+---
 
-If your device biometric module fails permanently (e.g., hardware damage), you must rely on your previously established Guardian system, or standard Seed Recovery if you manually exported your seed. 
+## NFTs, Marketplace & fApps
 
-## 🆘 Support Questions
+### Why is my newly revealed Ethereum, Base, or Robinhood NFT still showing placeholder art?
+Third-party indexers sometimes cache pre-reveal art after a collection reveals on-chain. fONE automatically detects likely-unrevealed EVM NFTs and fetches live on-chain metadata directly from the smart contract. You can also tap **Refresh Metadata** inside any EVM NFT card to force an immediate on-chain refresh.
 
-If you didn't find your answer here:
+### How do I negotiate an NFT price inside the Marketplace?
+Open any NFT in **FLIPPRX Marketplace** and tap **Negotiate Inline via MIMO E2EE** to chat directly with the owner using Mainnet encrypted messaging. Negotiations sync with the **MIMO** tab as clickable **Marketplace Deal Cards** with a **Go to NFT** button.
 
-1. Join our [Telegram community](https://t.me/flipprx)
-2. Contact admin@croak.work
+### Why is RLUSD or FLIPPRX not listed in Cross-Chain Swap (SimpleSwap)?
+RLUSD and FLIPPRX are native XRPL assets traded directly in **Swap → Instant** (native XRPL DEX & AMM with MEV Shield). Use **Swap → Cross-Chain** when bridging between different blockchains (such as XRP ⇄ BTC, ETH, SOL, or DOGE).
+
+---
+
+## Troubleshooting
+
+### Why is some of my XRP locked as "Reserved"?
+XRPL protocol rules require a **1.0 XRP Base Reserve** to activate an account, plus a **0.2 XRP Owner Reserve** per active trustline, open order, or escrow. Open **fApps → Token Access** (0 platform fee) to remove zero-balance trustlines and immediately unlock `0.2 XRP` per line.
+
+### My transaction failed or balance hasn't updated
+1. Verify you have selected the matching blockchain in the **Network Switcher** (especially for `0x` EVM chains: Ethereum vs. Base vs. Robinhood Chain).
+2. On XRPL, confirm you have enough spendable XRP above the `1 XRP` base reserve + `0.2 XRP` owner reserves, and include a **Destination Tag** whenever sending to a centralized exchange.
+3. Wait a few seconds for public RPC nodes to sync and tap **Refresh**.
+
+---
+
+## Support
+
+- **Telegram Community:** [t.me/fonewallet](https://t.me/fonewallet)
+- **X Updates:** [@_FLIPPRX_](https://x.com/_FLIPPRX_) · [@croakworks](https://x.com/croakworks)
+- **Security Trust Center:** [flipprx.one/audits](https://flipprx.one/audits)
+- **Direct Support Email:** `admin@croak.work`

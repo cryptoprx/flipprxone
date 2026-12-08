@@ -1,16 +1,19 @@
 <div align="center">
 
-<img src="images/flipicon.png" alt="FLIPPRX Wallet Logo" width="120" style="margin-bottom: 20px;" />
+<img src="images/flipicon.png" alt="fONE Wallet Logo" width="120" style="margin-bottom: 20px;" />
 
-# The Gateway to Web3 🌌
+# fONE Wallet (FLIPPRX ONE)
 
-**[🌐 Launch Web App](https://flipprx.one)** • **[💬 Telegram Community](https://t.me/flipprx)** • **[🐦 Follow Updates](https://twitter.com/_FLIPPRX_)**
+**Non-Custodial, Post-Quantum Ready, 7-Chain Web3 Wallet & DeFi Super-App — Built by [CROAKWORKS](https://croak.work)**
 
-[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](#)
-[![Security: WebAuthn](https://img.shields.io/badge/Security-SnapTap%20WebAuthn-orange.svg)](#)
-[![XRPL](https://img.shields.io/badge/Network-XRPL%20Mainnet-blue.svg)](https://xrpl.org/)
-[![Solana](https://img.shields.io/badge/Network-Solana%20Mainnet-purple.svg)](https://solana.com/)
-[![Next.js](https://img.shields.io/badge/Framework-Next.js%2015-black.svg)](https://nextjs.org/)
+**[Launch Web App](https://flipprx.one)** • **[Browser Extension](https://flipprx.one/extension)** • **[Android Mobile](https://flipprx.one/fone)** • **[Security Trust Center](https://flipprx.one/audits)** • **[Telegram](https://t.me/fonewallet)** • **[X (@_FLIPPRX_)](https://x.com/_FLIPPRX_)**
+
+[![Version](https://img.shields.io/badge/Version-v2.5.1-10B981.svg)](CHANGELOG.md)
+[![Networks](https://img.shields.io/badge/Networks-7%20Blockchains-blue.svg)](#-supported-blockchains-7-networks)
+[![Security](https://img.shields.io/badge/Security-SnapTap%20Passkeys%20%2B%20PQ%20Ready-orange.svg)](#-security--post-quantum-architecture)
+[![Audits](https://img.shields.io/badge/Audit-CW--AUD--2026--14%20(0%20Findings)-22c55e.svg)](https://flipprx.one/audits)
+[![Send Fees](https://img.shields.io/badge/Standard%20Send%20Fees-0%25%20All%207%20Chains-10B981.svg)](#-transparent-fee-schedule)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
 
 ---
 
@@ -18,113 +21,146 @@
 
 <table>
 <tr>
-<td width="70%">
+<td width="68%">
 
-## ✨ What is FLIPPRX ONE Wallet (fONE)?
+## What is fONE Wallet?
 
-**FLIPPRX ONE Wallet (fONE)** is an advanced, non-custodial wallet ecosystem running entirely inside your browser. No extensions. No accounts. With unparalleled **SnapTap WebAuth** security, a gorgeous glassmorphic interface, and a massive library of built-in Mini-dApps, fONE abstracts away the hard parts of crypto so you can focus on trading, collecting, and managing your portfolio.
+**fONE Wallet (FLIPPRX ONE)** is a non-custodial, multi-chain, passkey-powered Web3 wallet and DeFi hub engineered by **[CROAKWORKS](https://croak.work)**. Manage assets across **7 blockchains**, trade on native DEXs and AMMs with **MEV Shield**, collect and trade NFTs across chains, send hybrid post-quantum encrypted on-chain messages with **MIMO v4**, and access **25+ built-in ecosystem apps (fApps)** — all from a single unified interface.
 
-### 🎯 Core Audience
+Your recovery phrase and private signing keys never leave your device. Want to explore first? Try **Live Demo Mode** directly at **[flipprx.one](https://flipprx.one)** with zero sign-up required.
 
-- 🌐 **Web3 Explorers** - Interact across XRPL, Solana, and Bitcoin cleanly without juggling extensions.
-- 🎨 **NFT Collectors** - A full built-in marketplace with zero-fee utility bonds.
-- 🔒 **Privacy Advocates** - Nothing touches our servers; no email signup required.
-- ⚡ **Power Traders** - Live price backgrounds, instantaneous RPC nodes, and max send metrics.
+### Core Highlights
+
+- **7 Blockchains, One Vault** — XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, and Robinhood Chain derived deterministically from one **24-word BIP-39** master seed or **SnapTap Passkey**.
+- **0% Platform Fee on Standard Sends** — Plain sends and receives across all 7 networks pay only the underlying blockchain network fee.
+- **Post-Quantum Ready** — **Quantum Shield** (NIST ML-DSA-65 / ML-KEM-768) and **MIMO v4** hybrid post-quantum encrypted messaging.
+- **Built-In Super-App Suite** — Native XLS-20 NFT Marketplace, MEV-protected XRPL DEX & AMM swaps, Pulse & NFT Pulse, Account Lab PRO, Offline Cold Signer, and more.
 
 </td>
-<td width="30%" align="center">
-  <img src="images/hero.png" alt="Dashboard Interface" width="100%" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);" />
+<td width="32%" align="center">
+  <img src="images/hero.png" alt="fONE Wallet Dashboard" width="100%" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);" />
   <br>
-  <i><small>The native SPA Dashboard</small></i>
+  <i><small>fONE Wallet Unified Multi-Chain Dashboard</small></i>
 </td>
 </tr>
 </table>
 
 ---
 
-## 🔐 Military-Grade Security: SnapTap
+## Supported Blockchains (7 Networks)
 
-<div align="center">
-<img src="images/snap.png" alt="SnapTap" width="120" style="margin: 20px 0;"/>
+<div align="center" style="margin: 20px 0;">
+<img src="images/xrp.png" alt="XRP Ledger" width="56" style="margin: 0 12px;"/>
+<img src="images/solanaLogoMark.png" alt="Solana" width="56" style="margin: 0 12px;"/>
 </div>
 
-Forget storing insecure 12-to-24-word seeds. FLIPPRX introduces **SnapTap KMS**:
+Switch networks seamlessly from the header **Network Switcher** or manage all addresses and network toggles in **Settings → Wallets & Networks** (Ethereum, Base, and Robinhood Chain share your unified `0x` EVM wallet address):
 
-| Technology | Action |
-|-------------|--------|
-| 🔑 **WebAuthn Biometrics** | Keys are sealed inside your device's Secure Enclave (FaceID / Windows Hello). |
-| 🛡️ **AES-256-GCM** | Military-grade encryption payload derived locally via HKDF. |
-| 📱 **Zero Backend** | 100% Client-Side. We don't have servers that hold keys—ever. |
-| 👥 **Guardian Recovery** | Built-in Multi-Sig contact tools for device recovery. |
-
-> **If your device is lost or compromised, your biometrics keep your funds inaccessible.**
-
----
-
-## 🌟 The fApp Ecosystem
-
-Why leave the wallet to use DeFi? Navigate to the "Apps" tab to seamlessly load FLIPPRX's fully localized, native toolkit:
-
-### 🏪 Marketplace & Commerce
-- **FLIPPRX Marketplace:** Discover, buy, and sell official FLIPPRX NFTs. Features live global sales filtering, advanced Rarity scanning, and zero-fee bonding options.
-- **Convert Dust (Recycle):** Turn tiny, unusable leftover asset balances scattered across trustlines into useable FLIPPRX tokens instantly.
-
-### 🔐 Tools & Security
-- **Encrypted Notes:** A highly secure notepad protected by the exact same biometric WebAuthn security as your crypto keys.
-- **Account Recovery (Guardian):** Rely on trusted Multi-Sig contacts if you ever lose your device.
-- **Account Tools:** Toggle advanced ledger options like DID identity flags and Deposit Preauth.
-
-### 🏦 Advanced DeFi (XRPL Exclusives)
-- **Payment Checks:** Draft a digital check on-chain. Send XRP to a recipient that they can cash whenever they want—or cancel it.
-- **Scheduled Send (Escrow):** Cryptographically lock assets to be delivered on a future date.
+| Network | Capabilities |
+| :--- | :--- |
+| **XRP Ledger (XRPL)** | Native XRP & all issued tokens (`FLIPPRX`, `RLUSD`, `ECP`, `JNT`, `MFLIP`, `MFLIP2`, `FORKDAO`, AMM LP tokens), CLOB & XLS-30 AMM swaps with **MEV Shield**, permanent `XRP/FLIPPRX` LP Burn Vault, XLS-20 NFTs, XLS-56 atomic batching, Escrows, Checks, Token Access (Trustlines), **MIMO v4** encrypted chat, `.flipprx` domains, Holder Rank, and full Account Lab controls |
+| **Ethereum (ETH)** | Full Ethereum Mainnet parity: native ETH & ERC-20 (`USDC`, `USDT`, `DAI`, `WBTC`, `WETH`, `LINK`, etc.), aggregated DEX swaps (ParaSwap), 1-click cross-chain Auto-Pay, EIP-681 QR & POS, NFT gallery with live on-chain reveal refresh, Cold Signer support, and ERC-20 approval revoker |
+| **Solana (SOL)** | Native SOL, SPL & Token-2022 tokens, Jupiter DEX aggregation, Solana NFT gallery, plus empty-account SOL rent reclaim and SPL delegate revoker in Account Lab |
+| **Base** | Optimism-stack EVM Layer-2: native ETH & ERC-20 transfers, ParaSwap DEX aggregation, NFT gallery with live on-chain reveal refresh, Cold Signer support, and ERC-20 approval revoker |
+| **Bitcoin (BTC)** | Dual-address architecture: **Taproot (`bc1p`)** for Ordinals & Runes + **Native SegWit (`bc1q`)** quantum-shielded savings vault, RBF fee bumping, UTXO digital-artifact shielding, and Ordinals & Runes sending |
+| **Dogecoin (DOGE)** | Dogecoin Core 1.14.x compatible native DOGE transfers, UTXO artifact shielding, DRC-20 tracking, and Doginals gallery |
+| **Robinhood Chain** | Low-cost Arbitrum Orbit EVM Layer-2: native & ERC-20 transfers, NFT gallery with live on-chain reveal refresh, POS payments, and explorer tracking |
 
 ---
 
-## ⚡ Multi-Chain Mastery
+## Security & Post-Quantum Architecture
 
-<div align="center" style="margin: 30px 0;">
-<img src="images/xrp.png" alt="XRP" width="60" style="margin: 0 15px;"/>
-<img src="images/solanaLogoMark.png" alt="Solana" width="60" style="margin: 0 15px;"/>
+<div align="center">
+<img src="images/snap.png" alt="SnapTap Passkeys" width="110" style="margin: 16px 0;"/>
 </div>
 
-FLIPPRX supports fully independent multi-network architectures within the same single-page application experience:
+fONE Wallet is **100% self-custodial**. Your raw recovery phrase, password, and private signing keys never leave your device.
 
-- ✖️ **XRPL** - Blazing fast core ledger with token trustline handling, Escrow, Checks, and Multi-Sign functions.
-- ◎ **Solana** - High-speed handling, multi-account persistence, and integrated SPL tracking.
-- ₿ **Bitcoin** - Dedicated Native SegWit wallet tracking for top tier store-of-value integration.
-
-> **Seamlessly switch networks from the unified dashboard header drop-down.**
-
----
-
-## 🎨 Immersive Design: Glassmorphism UX
-
-Crypto apps shouldn't be boring spreadsheets. 
-
-- **Live Animated Interfaces:** Everything is wrapped in `framer-motion` for buttery smooth screen transitions. 
-- **Glass-Card Aesthetics:** Outdated brutalism is gone. Enjoy premium translucent panels mapping out your wealth.
-- **Background Price Alerts:** Get price fluctuations triggered directly inside your wallet via browser notification layers.
-- **Unified Dashboards:** Whether you are sweeping dust, adjusting Settings, or exploring the Marketplace, the UI never kicks you to external windows.
+| Layer | Protection |
+| :--- | :--- |
+| **SnapTap Passkeys & NFC** | Hardware-backed FIDO2/WebAuthn biometrics (Face ID, Touch ID, Windows Hello, NFC cards) alongside classic local password vaults and **24-word BIP-39** offline recovery. |
+| **Local AES-256-GCM Vault** | Keys are encrypted locally with authenticated AES-256-GCM, decrypted only in transient client memory while unlocked, and scrubbed immediately on auto-lock or panic freeze. |
+| **Quantum Shield (PQ Ready)** | Built into **Wallet Guard**: audits quantum key-exposure posture across all 7 chains, provisions NIST **ML-DSA-65 & ML-KEM-768** post-quantum keys, and guides Bitcoin `bc1q` savings vault usage. |
+| **MIMO v4 Hybrid PQ Chat** | End-to-end encrypted wallet-to-wallet messaging over XRPL memos upgraded to **ML-KEM-768 + ECDH** hybrid post-quantum encryption. Supports free **Burner Testnet** and permanent **Mainnet** chat (up to 8-member groups). |
+| **Offline Air-Gapped Cold Signer** | Sign XRPL, Solana, Ethereum, and Base transactions completely offline via QR pairing at **[flipprx.one/cold-signer](https://flipprx.one/cold-signer)** without exposing private keys to the internet. |
+| **MEV Shield (Anti-Sandwich)** | Enabled by default on XRPL swaps: `0.05%` exact-spot tolerance, all-or-nothing execution, priority queue routing, and 1-click split swaps for high-impact trades. |
+| **Anti-Clipper & Address Protection** | Visual start/end character paste checks, cross-chain address mismatch guards, and vanity address-poisoning alerts before you sign. |
+| **Guardian Multi-Sig & Wallet Guard** | Designate trusted XRPL co-signers for social account recovery, receive opt-in security alerts, and trigger 1-tap Emergency Freeze. |
+| **Security & Audits Trust Center** | View published internal CROAKWORKS audit dossiers — including **CW-AUD-2026-14 (v2.5.1, 0 remaining findings)** — anytime at **[flipprx.one/audits](https://flipprx.one/audits)**. |
 
 ---
 
-## 🚀 Get Started Now
+## The fApp Ecosystem (25+ Native Apps)
 
-1. **Launch**: Open [FLIPPRX ONE Wallet](https://flipprx.one)
-2. **Create**: Choose WebAuthn Security.
-3. **Fund**: Send XRP/SOL to activate your local address.
-4. **Explore**: Dive right into the Marketplace and native DeFi dApps.
+Everything runs natively inside one unified interface — switch between **Simple Mode** for everyday payments and **Pro Mode** for advanced DeFi & analytics, guided by contextual **Quick Tips** across all 42 screens and the native animated **fONE Notify** feedback system.
 
-<br>
+### Trading, Liquidity & Payments
+- **Instant DEX & AMM Swaps:** Native XRPL DEX/AMM with **MEV Shield**, Solana via **Jupiter**, and Ethereum/Base via **ParaSwap**.
+- **Cross-Chain Exchange & Buy/Sell:** Swap across chains via **SimpleSwap** with 1-click Auto-Pay, plus dedicated fiat **Buy Crypto / Sell to Bank** (Visa, Mastercard, Apple Pay, Google Pay, SEPA).
+- **Pulse & NFT Pulse:** Real-time XRPL token market radar, issuer inspector, and trending XRPL NFT launches with 1-tap swaps and floor sweeps.
+- **Pro Trader & LP Pools:** Native XRPL limit order books, XLS-30 AMM liquidity management across 6 ecosystem pools, and the permanent **`XRP/FLIPPRX` LP Burn Vault**.
+- **Vaults & Batch Pay:** Native XRPL Batch Multi-Pay (XLS-56) and Single Asset Vaults / Credit explorer (XLS-65d / XLS-66d).
+- **Point of Sale (POS) & Payment Requests:** Merchant QR checkout across all 7 networks with live fiat conversion and real-time payment detection.
+
+### Collectibles, Identity & Community
+- **FLIPPRX NFT Marketplace (`/market`):** Full XLS-20 marketplace featuring **FLIP Deck** (swipeable 3D slabs), **3D Holo Showcase**, **Split-Screen Pro Terminal**, **Floating Sweep Dock** (batch-buy up to 8 listings), **Deal Radar** trait-floor analytics, all-collection XRPL browsing, and **Inline MIMO Negotiation** with clickable deal cards.
+- **Multi-Chain NFT Vault:** Inspect and send NFTs across all 7 chains with automatic **live on-chain EVM reveal refresh** and 1-tap **Set as PFP** for your Collector Profile.
+- **PermaTell POMP (`/pomp`):** Create, share, and claim permanent Arweave/AO collectible badges.
+- **Domains, Proof of Flip, Games & Radio:** `.flipprx` Domains Manager, LP survivor **Proof of Flip**, **FLIPPRX Retro Game**, **AL-SAN's Avalanche**, **Fork DAO**, and **fRADIO** (on-chain audio NFTs + global radio).
+
+### Security & Power Tools
+- **Account Lab (PRO):** XRPL account flags, issuer profile, RegularKey, DepositPreauth, 2-step Blackhole Wizard & AccountDelete; Solana empty-account SOL rent reclaim & delegate revoker; EVM ERC-20 token approval scanner & revoker.
+- **Token Access & Token Burner:** Free (0 platform fee) XRPL trustline manager to reclaim `0.2 XRP` reserves, plus spam token disposal.
+- **XRPL Utilities & Personal Vault:** Payment Checks, Scheduled Send (Escrow), Convert Dust, Encrypted Notes, Multi-Chain Address Book, Price Converter, Portfolio Tracker, and Multi-Chain Block Explorer (`/explorer`).
+
+---
+
+## Transparent Fee Schedule
+
+**Standard sends and receives across all 7 blockchains always carry a 0% platform fee** (standard blockchain network/gas fees only). Creating wallets, adding/removing XRPL trustlines (`Token Access`), and burning `XRP/FLIPPRX` LP tokens also carry **0 platform fee**.
+
+Optional in-wallet swaps, XRPL NFT trades, escrows, and checks automatically discount based on optional FLIPPRX token or NFT holdings:
+
+| Holder Tier | Qualification (Optional) | XRPL DEX / NFT / Escrow | Solana & EVM Swaps |
+| :--- | :--- | :---: | :---: |
+| **VIP Exempt** | 10M+ FLIPPRX **or** 1/1 FLIPPRX NFT **or** FLIPPRX Bond NFT (Taxon 3) | **0 XRP** | **0%** |
+| **Tier 2** | 5M+ FLIPPRX | **0.025 XRP** | **0.10%** |
+| **Tier 1** | 1M+ FLIPPRX **or** standard FLIPPRX / verified community / Fork DAO NFT | **0.05 XRP** | **0.20%** |
+| **Standard** | No qualifying holdings | **0.075 XRP** | **0.35%** |
+
+- **MIMO Messaging:** `0.01 XRP` per Mainnet message • **Burner Testnet** is **Free (`0 XRP`)**.
+
+---
+
+## The fONE Product Suite
+
+| Platform | Availability | Link |
+| :--- | :--- | :--- |
+| **fONE Web App (7 Chains)** | Live — Desktop & Mobile Browsers (+ Live Demo Mode) | [flipprx.one](https://flipprx.one) |
+| **fONE Browser Extension (v2.2.0)** | Live — Chromium Browsers (Chrome, Brave, Edge, Opera, Vivaldi, Arc) | [flipprx.one/extension](https://flipprx.one/extension) |
+| **fONE Mobile (XRPL Super-App)** | Live Android Beta APK • Play Store & iOS Coming Soon | [flipprx.one/fone](https://flipprx.one/fone) · [Mobile Docs](https://github.com/cryptoprx/fone-mobile) |
+| **Offline Air-Gapped Cold Signer** | Live — QR Signing for XRPL, Solana, Ethereum & Base | [flipprx.one/cold-signer](https://flipprx.one/cold-signer) |
+
+---
+
+## Documentation & Resources
+
+- **[Wiki Home](wiki/Home.md)** — Full ecosystem overview and navigation
+- **[Getting Started](wiki/Getting-Started.md)** — Setup, 24-word backup, SnapTap Passkeys, Live Demo, and funding guide
+- **[Security Architecture](wiki/Security.md)** — Non-custodial custody, Quantum Shield, MIMO v4, MEV Shield, Cold Signer, and Guardians
+- **[FAQ](wiki/FAQ.md)** — Answers to common multi-chain, NFT, fee, and troubleshooting questions
+- **[Changelog](CHANGELOG.md)** — Release history from v1.0.0 through v2.5.1
+
+---
 
 <div align="center">
 
-<img src="images/banner.png" alt="FLIPPRX Wallet Banner" width="100%" style="border-radius: 12px; margin-bottom: 20px;" />
+<img src="images/banner.png" alt="fONE Wallet Banner" width="100%" style="border-radius: 12px; margin-bottom: 20px;" />
 
-**Built with ❤️ for the Web3 Community**
+**Official Links:** [flipprx.one](https://flipprx.one) • [flipprx.xyz](https://flipprx.xyz) • [croak.work](https://croak.work) • [Telegram](https://t.me/fonewallet) • [X (@_FLIPPRX_)](https://x.com/_FLIPPRX_) • [X (@croakworks)](https://x.com/croakworks) • `admin@croak.work`
 
 <img src="images/CROAKWORKS.png" alt="CROAKWORKS" width="150" style="margin-top: 20px;"/>
 
-© 2026 FLIPPRX ONE. All Rights Reserved.
+© 2026 **CROAKWORKS** — fONE Wallet (FLIPPRX ONE). All Rights Reserved.
 
 </div>

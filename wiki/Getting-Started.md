@@ -1,60 +1,68 @@
-# Getting Started with FLIPPRX ONE Wallet (fONE)
+# Getting Started with fONE Wallet (FLIPPRX ONE)
 
-Welcome to FLIPPRX ONE! Establishing your high-security profile takes less than 60 seconds.
-
----
-
-## 🚀 Step 1: Open the App
-
-Because fONE is a Single Page Application (SPA), there is nothing to download.
-Visit **[flipprx.one](https://flipprx.one)** on your Desktop, Tablet, or Mobile browser.
+Setting up your non-custodial, 7-chain wallet takes less than 60 seconds — or you can explore immediately using **Live Demo Mode**.
 
 ---
 
-## 🆕 Step 2: Establish a Secure Local Profile
+## Step 1: Open fONE Wallet
 
-When you first load the page, you have two primary options:
+Visit **[flipprx.one](https://flipprx.one)** on any modern desktop, tablet, or mobile browser — no account registration or email required.
 
-### Option A: The SnapTap WebAuth Route (Highly Recommended)
+You can also use fONE via:
+- **fONE Browser Extension (v2.2.0):** Available for Chromium browsers (Chrome, Brave, Edge, Opera, Vivaldi, Arc) at **[flipprx.one/extension](https://flipprx.one/extension)**.
+- **fONE Mobile (Android Beta):** Download the verified APK at **[flipprx.one/fone](https://flipprx.one/fone)** (Google Play & iOS App Store coming soon).
+- **Live Demo Mode:** Click **Try Live Demo** on the welcome screen to inspect the full dashboard, swap flows, and fApps safely before creating a wallet.
 
-We heavily advise using SnapTap. This binds your wallet to your device's biometric security (FaceID/TouchID/Windows Hello).
+---
 
-1. Click **"Create New Wallet"**
-2. Choose **"SnapTap WebAuth"**
-3. Your browser will prompt you to authenticate using your device's native security prompt.
-4. Scan your face, or enter your device's secure PIN.
-5. Setup Complete! The underlying cryptographic keys are now sealed to your hardware. 
+## Step 2: Create or Import Your Wallet
+
+### Option A: Create a New Wallet (24-Word Default + SnapTap Passkey)
+
+1. Tap **Create New Wallet**.
+2. fONE generates a **24-word BIP-39 recovery phrase** locally on your device (with optional 25th-word passphrase), deterministically deriving addresses for all **7 supported blockchains**.
+3. **Write down your 24-word recovery phrase on paper** and store it offline. Never screenshot it or save it in cloud notes.
+4. Choose your unlock protection:
+   - **SnapTap Passkey (Recommended):** Bind your local vault to Face ID, Touch ID, Windows Hello, or a SnapTap NFC card.
+   - **Classic Password Vault:** Protect your local vault with a strong passphrase.
+5. Give your wallet a custom nickname right on the **Vault Created** screen (or rename it anytime later in Wallet Manager).
 
 ### Option B: Import an Existing Wallet
 
-If you are migrating from an older wallet (like Xaman):
+fONE automatically detects four import formats:
+- **BIP-39 Recovery Phrase:** 24-word or 12-word mnemonic (plus optional 25th-word passphrase).
+- **XRPL Family Seed:** Standard XRPL secret starting with `s...`.
+- **Encrypted Backup File (`.json`):** Restore a password-protected fONE migration backup package.
+- **Watch-Only Address:** Paste any public address (`r...`, `0x...`, Solana, `bc1...`, `D...`) to monitor live balances without loading private keys.
 
-1. Click **"Import Wallet"**
-2. Depending on your key format, select **"Seed Phrase"** or **"Family Seed (s...)"**.
-3. Carefully input the data.
-4. You will then be prompted to secure this import using SnapTap Biometrics, ensuring the imported keys are locked down locally.
-
----
-
-## 💰 Step 3: Funding and Initialization
-
-If you generated a brand new XRPL wallet, your address currently does not exist on the global ledger. 
-
-1. Look near the top of your dashboard to locate your `r...` address.
-2. Copy it.
-3. Send **at least 1 XRP** to this address from an exchange (like Coinbase, Binance) or another wallet.
-4. The moment the ledger clears the transaction (typically 3 seconds), your dashboard will spring to life, showing your live balance and activating all fApps.
+*Tip: If your imported XRPL address has an on-chain Domain configured (such as a `.flipprx` name), fONE automatically pre-fills it as your wallet label.*
 
 ---
 
-## 🌍 Step 4: Exploring the fApps
+## Step 3: Fund Your Wallet
 
-You are now in full control of a multi-chain node. 
+Tap **Receive** (or **Quick Receive** in the header) to view QR codes and copyable addresses for all 7 networks:
 
-Click over to the **Apps** tab located on your bottom or side navigation bar. From here, you can instantly:
-- Open the **FLIPPRX Marketplace** to collect native NFTs.
-- Use **Address Book** to save your friends' payout addresses.
-- Write a few **Encrypted Notes** to safely store sensitive real-life data.
-- Switch to **Solana** or **Bitcoin** easily from the top-right dropdown toggle to manage entirely different blockchain infrastructure from the same exact UI.
+- **XRPL:** Send at least **1 XRP** to activate a brand-new XRPL address (protocol Base Reserve). Each trustline, open order, or escrow reserves an additional **0.2 XRP** (reclaimable when closed).
+- **Ethereum / Base / Robinhood Chain:** All three EVM networks share your single derived `0x...` address — always double-check that the sender uses the matching network.
+- **Bitcoin:** Receive to your default **Taproot (`bc1p`)** address (Ordinals & Runes) or switch to your **Native SegWit (`bc1q`)** quantum-shielded savings address inside the Receive modal.
+- **Solana & Dogecoin:** Copy your `SOL` or `DOGE` address directly from the Quick Receive grid.
 
-Welcome to the future of DeFi.
+Manage which networks appear in your header switcher anytime under **Settings → Wallets & Networks**.
+
+---
+
+## Step 4: Explore Simple Mode, Pro Mode & Quick Tips
+
+- **Simple / Pro Mode:** Start in **Simple Mode** for streamlined sending, receiving, and swaps, or switch to **Pro Mode** for advanced DEX limit orders, AMM pools, and analytics.
+- **Quick Tips:** Tap any `?` **HelpTip** icon or **CoachTip** card across all 42 screens for instant plain-English explanations (toggleable in Settings).
+- **Explore fApps:** Open the **Apps** tab to launch **FLIPPRX Marketplace**, **Pulse & NFT Pulse**, **MIMO v4**, **Wallet Guard (Quantum Shield)**, **Account Lab**, **POMP**, **Point of Sale**, **Encrypted Notes**, and more.
+
+---
+
+## Need Help?
+
+- Check the **[FAQ](FAQ)** or **[Security Guide](Security)**
+- Join the community on Telegram: **[t.me/fonewallet](https://t.me/fonewallet)**
+- Follow updates on X: **[@_FLIPPRX_](https://x.com/_FLIPPRX_)**
+- Contact support: `admin@croak.work`
