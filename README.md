@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="images/flipicon.png" alt="fONE Wallet Logo" width="120" style="margin-bottom: 20px;" />
+<img src="images/banner.png" alt="fONE Wallet — One Passkey Wallet. Seven Chains. Zero Custody." width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
+
+<img src="images/flipicon.png" alt="fONE Wallet Logo" width="100" style="margin-bottom: 12px;" />
 
 # fONE Wallet (FLIPPRX ONE)
 
@@ -50,8 +52,13 @@ Your recovery phrase and private signing keys never leave your device. Want to e
 ## Supported Blockchains (7 Networks)
 
 <div align="center" style="margin: 20px 0;">
-<img src="images/xrp.png" alt="XRP Ledger" width="56" style="margin: 0 12px;"/>
-<img src="images/solanaLogoMark.png" alt="Solana" width="56" style="margin: 0 12px;"/>
+<img src="images/xrp.png" alt="XRP Ledger" width="44" style="margin: 0 10px;"/>
+<img src="images/eth-logo.svg" alt="Ethereum" width="44" style="margin: 0 10px;"/>
+<img src="images/solanaLogoMark.png" alt="Solana" width="44" style="margin: 0 10px;"/>
+<img src="images/base-logo.svg" alt="Base" width="44" style="margin: 0 10px;"/>
+<img src="images/btc-logo.svg" alt="Bitcoin" width="44" style="margin: 0 10px;"/>
+<img src="images/doge-logo.svg" alt="Dogecoin" width="44" style="margin: 0 10px;"/>
+<img src="images/robinhood-logo.svg" alt="Robinhood Chain" width="44" style="margin: 0 10px;"/>
 </div>
 
 Switch networks seamlessly from the header **Network Switcher** or manage all addresses and network toggles in **Settings → Wallets & Networks** (Ethereum, Base, and Robinhood Chain share your unified `0x` EVM wallet address):
@@ -155,11 +162,13 @@ Optional in-wallet swaps, XRPL NFT trades, escrows, and checks automatically dis
 
 <div align="center">
 
-<img src="images/banner.png" alt="fONE Wallet Banner" width="100%" style="border-radius: 12px; margin-bottom: 20px;" />
+<img src="images/showcase.png" alt="fONE Wallet — Your Keys. Your Chains. Zero Compromise." width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
 
 **Official Links:** [flipprx.one](https://flipprx.one) • [flipprx.xyz](https://flipprx.xyz) • [croak.work](https://croak.work) • [Telegram](https://t.me/fonewallet) • [X (@_FLIPPRX_)](https://x.com/_FLIPPRX_) • [X (@croakworks)](https://x.com/croakworks) • `admin@croak.work`
 
-<img src="images/CROAKWORKS.png" alt="CROAKWORKS" width="150" style="margin-top: 20px;"/>
+<br/>
+
+<img src="images/CROAKWORKS.png" alt="CROAKWORKS" width="170" style="margin-top: 12px;"/>
 
 © 2026 **CROAKWORKS** — fONE Wallet (FLIPPRX ONE). All Rights Reserved.
 
