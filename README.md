@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/fone-banner-v25.png" alt="FLIPPRX ONE (fONE) — Non-Custodial 8-Chain Web3 Wallet" width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
+<img src="images/fone-banner-v27.png" alt="FLIPPRX ONE (fONE) — One Passkey Wallet. Eight Chains. Zero Custody." width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
 
 <img src="images/flipicon.png" alt="FLIPPRX ONE Logo" width="100" style="margin-bottom: 12px;" />
 
@@ -169,7 +169,7 @@ Optional in-wallet swaps, XRPL NFT trades, escrows, and checks automatically dis
 
 <div align="center">
 
-<img src="images/showcase.png" alt="FLIPPRX ONE — Your Keys. Your Chains. Zero Compromise." width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
+<img src="images/showcase-v27.png" alt="FLIPPRX ONE — Your Keys. Your 8 Chains. Zero Compromise." width="100%" style="border-radius: 14px; margin-bottom: 20px;" />
 
 **Official Links:** [flipprx.one](https://flipprx.one) • [flipprx.xyz](https://flipprx.xyz) • [croak.work](https://croak.work) • [Telegram](https://t.me/fonewallet) • [X (@_FLIPPRX_)](https://x.com/_FLIPPRX_) • [X (@croakworks)](https://x.com/croakworks) • `admin@croak.work`
 
