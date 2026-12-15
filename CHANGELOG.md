@@ -1,21 +1,53 @@
 # Changelog
 
-All notable user-facing updates to **fONE Wallet (FLIPPRX ONE)** by **CROAKWORKS** are documented in this file.
+All notable user-facing updates to **FLIPPRX ONE (fONE Wallet)** by **CROAKWORKS** are documented in this file.
 
 > **Note:** This repository provides official consumer documentation and release notes. For published security verification reports, visit the **[CROAKWORKS Security & Audits Trust Center](https://flipprx.one/audits)**.
+
+---
+
+## [2.7.0] - 2026-12
+
+### Major Features & Multi-Chain Expansion
+- **Native Multi-Chain Staking (`fApps → Native Staking`)** — Launched non-custodial native staking across three networks:
+  - **Solana (SOL):** Validator delegation, stake-account deactivation, and verified activation-state cooldown withdrawals.
+  - **Cardano (ADA):** Stake-key registration, stake-pool delegation, reward withdrawals, and deregistration backed by strict on-chain stake account validation.
+  - **Ethereum (ETH):** Liquid staking via **Lido** (`stETH` / `wstETH`) with separate ERC-20 approval hash/status tracking and withdrawal queue claims.
+- **Cardano CIP-25 & CIP-68 NFT Gallery** — Added full Cardano NFT discovery, nested & flat CIP-68 metadata/artwork unwrapping, traits display, strict NFT vs. fungible token classification, and lossless gallery sync.
+- **Pro Wallet UX Overhaul** — Introduced multi-fiat currency display with live **24h Portfolio PnL**, **Quick Account Switcher**, **`⌘K` Command Palette**, **1-tap Quick Receive**, **Notification Inbox Drawer**, **Name Resolver** (`.flipprx`, ENS, SNS, Bithomp), **EVM Gas Priority Tiers**, **Unified Shareable Receipts**, **Pro History Decoding & Tax CSV Export**, bespoke light/dark fApp icons with glassy green controls, and a **compact mobile top nav bar** with viewport-safe network selector.
+- **FLIPPRX ONE Lead Branding** — Standardized public branding and SEO metadata to lead with **FLIPPRX ONE** while preserving **fONE** as the monogram mark.
+
+### Security & Reliability
+- **Vault Backup & Key Portability Hardening** — `.fonevault` exports now clearly disclose any separately imported accounts they exclude and require acknowledgment; Full Migration Backups verify every imported key before reporting success.
+- **Retired DApp Auto-Approval Grants** — Retired Gaming Mode auto-approval grants and cleared legacy saved grants on unlock so every transaction requires explicit manual approval.
+- **XRPL Payout Finality Hardening** — Hardened Proof of Flip payout retries to require confirmed XRPL finality or full-ledger-window absence before replacing a timed-out transaction.
+- **WalletGuard Notification Audit** — Fixed alert read-state persistence (including when locked or watch-only), prevented historical alerts from resurrecting as unread, restricted Solana unauthorized-tx alarms to outgoing transfers, decoded 40-char hex XRPL token symbols, and added one-click explorer links.
+
+---
+
+## [2.6.0] - 2026-12
+
+### Major Features
+- **Cardano Mainnet Support (8th Blockchain)** — Added full non-custodial Cardano Mainnet (`ADA` & native tokens) with multi-address **CIP-1852** derivation, optional recovery passphrase support, pre-sign BIP32-Ed25519 signable-UTXO verification, exact attached-ADA token-send confirmation previews, and incomplete-sync protection.
+- **Tiered Multi-Chain XRP Referral Program (`/ref/[code]`)** — Earn **15%–30% fee share** paid strictly in native **XRP** across XRPL, Solana, Ethereum, and Base, complete with dedicated `/ref/[code]` invite pages, dynamic OG banners, and cryptographic wallet ownership verification on status and payout actions.
+- **Biometric-Protected Individual Key Exports** — Added verified private-key export inside Settings for **EVM (`0x` for MetaMask & legacy wallets)**, **Solana**, **Bitcoin** (with accurate Taproot `bc1p` recovery instructions for UniSat, OKX Wallet, and Bitcoin Core `tr()`), and **Dogecoin**.
+- **PermaTell POMP Issuer Claim Word + QR** — Issuers can now view the campaign claim word alongside its shareable QR code directly inside POMP.
+
+### Security & Verification
+- **CW-AUD-2026-16 Security Audit (0 Findings)** — Completed a full 3-wave security & correctness audit across all 8 chains, staking, referrals, recovery, and UI flows with **0 remaining findings** and **1,000+ automated tests**.
 
 ---
 
 ## [2.5.1] - 2026-12
 
 ### Major Features & UX Upgrades
-- **0% Platform Fee on Standard Sends Across All 7 Chains** — Plain sends and receives on XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, and Robinhood Chain now carry a 0% platform fee (blockchain network fee only).
-- **Live Demo Mode & Unified fONE Wallet Branding** — Explore the full wallet interface immediately with zero setup, backed by a 3-phase clarity overhaul, unified design system, and dedicated About page (`/about`).
+- **0% Platform Fee on Standard Sends Across All Chains** — Plain sends and receives carry a 0% platform fee (blockchain network fee only).
+- **Live Demo Mode & Unified Branding** — Explore the full wallet interface immediately with zero setup, backed by a 3-phase clarity overhaul, unified design system, and dedicated About page (`/about`).
 - **Bitcoin & Dogecoin Protocol Overhaul** — Upgraded Bitcoin with dual-address Taproot (`bc1p`) + Native SegWit (`bc1q`) savings management, Replace-By-Fee (RBF), enhanced Ordinals & Runes transfers, and UTXO artifact shielding, alongside Dogecoin Core 1.14.x parity.
 - **FLIPPRX Marketplace Pro UX** — Introduced a 5-phase marketplace upgrade featuring a Split-Screen Pro Terminal, Floating Floor Sweep Dock (batch-buy up to 8 listings), refined 3D FLIP Deck & Holo Showcase, and faster social share previews.
 - **Quick Tips System Across All 42 Screens** — Added contextual HelpTip popovers, CoachTip guidance cards, and a Settings toggle so newcomers and power users can learn any screen inline.
 - **fONE Notify & Minimal Loader** — Replaced third-party toasts with the native animated **fONE Notify** notification system and a sleek squared `BlockchainGridLoader`.
-- **Pulse & NFT Pulse Intelligence** — Upgraded live token/NFT market feeds, issuer token inspector, and compact 7-chain **Quick Receive** dropdown.
+- **Pulse & NFT Pulse Intelligence** — Upgraded live token/NFT market feeds, issuer token inspector, and compact **Quick Receive** dropdown.
 - **Live AMM Pool Analytics** — Improved 24h volume, APR, live supply, and multi-hop swap route metrics in Stats.
 
 ### Security & Verification
@@ -26,7 +58,7 @@ All notable user-facing updates to **fONE Wallet (FLIPPRX ONE)** by **CROAKWORKS
 ## [2.5.0] - 2026-12
 
 ### Major Features
-- **Full Ethereum Mainnet Parity (7-Chain Expansion)** — Added native Ethereum Mainnet (`ETH`, ERC-20 tokens, ParaSwap DEX aggregation, EIP-681 QR/POS, 1-click SimpleSwap Auto-Pay, Cold Signer, and ERC-20 approval revoker) unified inside **Settings → Wallets & Networks** alongside Base and Robinhood Chain.
+- **Full Ethereum Mainnet Parity** — Added native Ethereum Mainnet (`ETH`, ERC-20 tokens, ParaSwap DEX aggregation, EIP-681 QR/POS, 1-click SimpleSwap Auto-Pay, Cold Signer, and ERC-20 approval revoker) unified inside **Settings → Wallets & Networks** alongside Base and Robinhood Chain.
 - **MIMO v4 Hybrid Post-Quantum Messaging** — Upgraded on-chain encrypted chat to **NIST ML-KEM-768 + ECDH** hybrid encryption with both free **Burner Testnet** and permanent **Mainnet** direct/group messaging.
 - **Post-Quantum Readiness & Quantum Shield** — Added **Quantum Shield** inside Wallet Guard to audit cross-chain quantum exposure, provision **ML-DSA-65 / ML-KEM-768** post-quantum keys, default new wallets to **24-word BIP-39** recovery phrases, and enable **Bitcoin Native SegWit (`bc1q`)** quantum-shielded savings addresses.
 - **fONE Browser Extension v2.2.0** — Published the post-quantum ready Manifest V3 Chromium browser extension (`/extension`) with SHA-256 verification.
@@ -112,4 +144,4 @@ All notable user-facing updates to **fONE Wallet (FLIPPRX ONE)** by **CROAKWORKS
 
 ---
 
-**Launch fONE Wallet:** [https://flipprx.one](https://flipprx.one) • **Trust Center:** [https://flipprx.one/audits](https://flipprx.one/audits) • **Support:** `admin@croak.work`
+**Launch FLIPPRX ONE:** [https://flipprx.one](https://flipprx.one) • **Trust Center:** [https://flipprx.one/audits](https://flipprx.one/audits) • **Support:** `admin@croak.work`
