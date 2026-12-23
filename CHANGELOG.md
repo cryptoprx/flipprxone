@@ -2,11 +2,17 @@
 
 All notable user-facing updates to **FLIPPRX ONE (fONE Wallet)** by **CROAKWORKS** are documented in this file.
 
-> **Note:** This repository provides official consumer documentation and release notes. For published security verification reports, visit the **[CROAKWORKS Security & Audits Trust Center](https://flipprx.one/audits)**.
+> **Note:** This repository provides official consumer documentation and release notes for **[FLIPPRX ONE Wallet (fONE Wallet)](https://www.flipprx.one/)**. For published security verification reports, visit the **[CROAKWORKS Security & Audits Trust Center](https://www.flipprx.one/audits)**.
 
 ---
 
 ## [2.7.0] - 2026-12
+
+### UX Simplification, Plain Language & Discovery
+- **Beginner-Friendly Simple Mode Overhaul** — Simplified the default **Simple Mode** across the dashboard Hero Card, Assets toolbar, Swap engine, Cross-Chain Exchange, NFTs tab bar, Settings key disclosures, Onboarding, Marketplace browse cards, and Landing Page so everyday users see a calm, focused interface while power users keep every advanced tool 1 tap away in **Pro Mode**.
+- **Plain-Language Copy Audit** — Replaced unnecessary jargon across 41 screens with clear, everyday language while preserving all underlying security guarantees.
+- **Full SSR & Search Discovery Upgrade** — Enabled full server-side rendering for the homepage hero and ecosystem links at **[https://www.flipprx.one](https://www.flipprx.one/)**, aligned canonical URLs and IndexNow indexing, and expanded automated test coverage to **1,157+ passing tests**.
+- **Proof of Flip v2 Timed Vaults (`/locks`) & XRPL NFT Launchpad (`/market/launchpad`)** — Added verifiable 2-of-2 Timed Vaults with public 1:1 FLIPPRX burn transparency and a full XRPL NFT Launchpad.
 
 ### Major Features & Multi-Chain Expansion
 - **Native Multi-Chain Staking (`fApps → Native Staking`)** — Launched non-custodial native staking across three networks:

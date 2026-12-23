@@ -37,7 +37,7 @@ FLIPPRX ONE actively prepares your portfolio and communications for the post-qua
 
 ## 4. Offline Air-Gapped Cold Signer
 
-For high-value holdings and cold storage, FLIPPRX ONE includes a built-in **Offline Air-Gapped Cold Signer** at **[flipprx.one/cold-signer](https://flipprx.one/cold-signer)**:
+For high-value holdings and cold storage, FLIPPRX ONE Wallet includes a built-in **Offline Air-Gapped Cold Signer** at **[www.flipprx.one/cold-signer](https://www.flipprx.one/cold-signer)**:
 
 - Keep your keys on a dedicated offline device that never connects to the internet.
 - Prepare transactions on your everyday device, scan QR codes to sign offline on your air-gapped device, and broadcast the signed transaction back via QR.
@@ -64,7 +64,7 @@ For high-value holdings and cold storage, FLIPPRX ONE includes a built-in **Offl
 
 ## 7. Security Audits Trust Center
 
-CROAKWORKS conducts continuous multi-wave internal security engineering audits and publishes verification dossiers openly in the **[Trust Center](https://flipprx.one/audits)**:
+CROAKWORKS conducts continuous multi-wave internal security engineering audits and publishes verification dossiers openly in the **[Trust Center](https://www.flipprx.one/audits)**:
 
 - **CW-AUD-2026-16 (v2.6.0 / v2.7.0):** 3-wave full-codebase audit across all 8 chains, staking, referrals & backups — **0 remaining findings**
 - **CW-AUD-2026-14 (v2.5.1):** 3-wave full-codebase audit — **0 remaining findings**

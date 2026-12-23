@@ -6,11 +6,11 @@ Setting up your non-custodial, **8-chain** wallet takes less than 60 seconds —
 
 ## Step 1: Open FLIPPRX ONE
 
-Visit **[flipprx.one](https://flipprx.one)** on any modern desktop, tablet, or mobile browser — no account registration or email required.
+Visit **[https://www.flipprx.one](https://www.flipprx.one/)** on any modern desktop, tablet, or mobile browser — no account registration or email required.
 
-You can also use FLIPPRX ONE via:
-- **fONE Browser Extension (v2.2.0):** Available for Chromium browsers (Chrome, Brave, Edge, Opera, Vivaldi, Arc) at **[flipprx.one/extension](https://flipprx.one/extension)**.
-- **fONE Mobile (Android Beta):** Download the verified APK at **[flipprx.one/fone](https://flipprx.one/fone)** (Google Play & iOS App Store coming soon).
+You can also use FLIPPRX ONE Wallet (fONE Wallet) via:
+- **fONE Browser Extension (v2.2.0):** Available for Chromium browsers (Chrome, Brave, Edge, Opera, Vivaldi, Arc) at **[www.flipprx.one/extension](https://www.flipprx.one/extension)**.
+- **fONE Mobile (Android Beta):** Download the verified APK at **[www.flipprx.one/fone](https://www.flipprx.one/fone)** (Google Play & iOS App Store coming soon).
 - **Live Demo Mode:** Click **Try Live Demo** on the welcome screen to inspect the full dashboard, swap flows, staking, and fApps safely before creating a wallet.
 
 ---
@@ -69,5 +69,5 @@ Manage which networks appear in your header switcher anytime under **Settings �
 
 - Check the **[FAQ](FAQ)** or **[Security Guide](Security)**
 - Join the community on Telegram: **[t.me/fonewallet](https://t.me/fonewallet)**
-- Follow updates on X: **[@_FLIPPRX_](https://x.com/_FLIPPRX_)**
+- Follow updates on X: **[@fONEwallet](https://x.com/fONEwallet)** · **[@_FLIPPRX_](https://x.com/_FLIPPRX_)**
 - Contact support: `admin@croak.work`

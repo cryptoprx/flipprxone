@@ -9,14 +9,17 @@ Common questions about **FLIPPRX ONE (fONE Wallet)** answered.
 ### What is FLIPPRX ONE (fONE Wallet)?
 **FLIPPRX ONE** *(monogram **fONE**)* is a non-custodial, post-quantum ready, **8-chain** Web3 wallet and DeFi hub built by **[CROAKWORKS](https://croak.work)**. It unifies asset management across XRPL, Solana, Ethereum, Bitcoin, Cardano, Dogecoin, Base, and Robinhood Chain with native staking, DEX/AMM swaps, an XLS-20 NFT Marketplace, Cardano CIP-25/CIP-68 NFTs, MIMO v4 hybrid post-quantum messaging, an Offline Cold Signer, and 25+ native fApps.
 
-### Can I try FLIPPRX ONE before creating an account?
-**Yes.** Visit **[flipprx.one](https://flipprx.one)** and launch **Live Demo Mode** to explore the dashboard, swap flows, staking, marketplace, and fApps with zero signup or keys required.
+### Can I try FLIPPRX ONE Wallet before creating an account?
+**Yes.** Visit **[https://www.flipprx.one](https://www.flipprx.one/)** and launch **Live Demo Mode** to explore the dashboard, swap flows, staking, marketplace, and fApps with zero signup or keys required.
 
 ### Is there a browser extension or mobile app?
 **Yes:**
-- **Web App (8 Chains):** **[flipprx.one](https://flipprx.one)** — runs directly in desktop and mobile browsers.
-- **fONE Browser Extension (v2.2.0):** Available for **Chromium browsers only** (Chrome, Brave, Edge, Opera, Vivaldi, Arc — Firefox is not supported) at **[flipprx.one/extension](https://flipprx.one/extension)** with SHA-256 verification.
-- **fONE Mobile (XRPL Super-App):** Android Beta APK live at **[flipprx.one/fone](https://flipprx.one/fone)** (Google Play and iOS App Store coming soon). See **[cryptoprx/fone-mobile](https://github.com/cryptoprx/fone-mobile)** for mobile docs.
+- **FLIPPRX ONE Wallet Web App (8 Networks):** **[https://www.flipprx.one](https://www.flipprx.one/)** — runs directly in desktop and mobile browsers.
+- **fONE Browser Extension (v2.2.0):** Available for **Chromium browsers only** (Chrome, Brave, Edge, Opera, Vivaldi, Arc — Firefox is not supported) at **[www.flipprx.one/extension](https://www.flipprx.one/extension)** with SHA-256 verification.
+- **fONE Mobile (XRPL Super-App):** Android Beta APK live at **[www.flipprx.one/fone](https://www.flipprx.one/fone)** (Google Play and iOS App Store coming soon). See **[cryptoprx/fone-mobile](https://github.com/cryptoprx/fone-mobile)** for mobile docs.
+
+### Is fONE Wallet by CROAKWORKS affiliated with Fone Network or Flipper Zero/One?
+**No.** **FLIPPRX ONE Wallet (fONE Wallet)** at **[https://www.flipprx.one](https://www.flipprx.one/)** is an independent multi-chain XRPL & Web3 wallet built by **CROAKWORKS** and is not affiliated with Fone Network (`fone.dev`) or Flipper Zero / Flipper One.
 
 ### Can CROAKWORKS or FLIPPRX access or freeze my funds?
 **No.** FLIPPRX ONE is 100% self-custodial. Your raw seed phrase and private keys never leave your device, and we cannot access, move, or freeze your on-chain funds under any circumstances.
@@ -82,7 +85,7 @@ Inside the **Receive** modal on Bitcoin, you can switch between your default **T
 **MEV Shield** is ON by default for XRPL swaps to defeat front-running sandwich bots. It uses `0.05%` exact-spot tolerance and all-or-nothing execution (`tfFillOrKill`). If a bot moves the pool price past your limit before execution, XRPL automatically cancels your swap (`tecKILLED`) with **0 funds spent**. Simply let the quote refresh and retry — or for large trades, tap **Split into 2×–4× Protected Swaps**.
 
 ### How does the Offline Cold Signer work?
-Open **[flipprx.one/cold-signer](https://flipprx.one/cold-signer)** on a dedicated offline device to sign XRPL, Solana, Ethereum, and Base transactions via QR codes without exposing private keys to the internet.
+Open **[www.flipprx.one/cold-signer](https://www.flipprx.one/cold-signer)** on a dedicated offline device to sign XRPL, Solana, Ethereum, and Base transactions via QR codes without exposing private keys to the internet.
 
 ---
 

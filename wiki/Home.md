@@ -27,20 +27,23 @@ FLIPPRX ONE brings multi-chain portfolio management, native staking, DEX/AMM tra
 - **MEV Shield & Pro Trading** — Anti-sandwich XRPL DEX/AMM swaps, Jupiter (Solana), ParaSwap (Ethereum & Base), SimpleSwap cross-chain swaps, fiat Buy/Sell, and permanent `XRP/FLIPPRX` LP burns.
 - **FLIPPRX Marketplace & Multi-Chain NFTs** — 3D FLIP Deck, Holo Showcase, Split-Screen Pro Terminal, Floor Sweep Dock, Deal Radar, Cardano CIP-25/CIP-68 NFT gallery, live on-chain EVM reveal refresh, and PermaTell POMP badges.
 - **MIMO v4 Hybrid Post-Quantum Messenger** — Serverless, wallet-to-wallet encrypted chat over XRPL memos with free Burner Testnet, permanent Mainnet rooms, and inline NFT negotiation.
-- **Cross-Platform Access** — Web App ([flipprx.one](https://flipprx.one)), Chromium Browser Extension v2.2.0 ([flipprx.one/extension](https://flipprx.one/extension)), Android Mobile App ([flipprx.one/fone](https://flipprx.one/fone)), and Offline Air-Gapped Cold Signer ([flipprx.one/cold-signer](https://flipprx.one/cold-signer)).
+- **Cross-Platform Access** — Web App ([www.flipprx.one](https://www.flipprx.one/)), Chromium Browser Extension v2.2.0 ([www.flipprx.one/extension](https://www.flipprx.one/extension)), Android Mobile App ([www.flipprx.one/fone](https://www.flipprx.one/fone)), and Offline Air-Gapped Cold Signer ([www.flipprx.one/cold-signer](https://www.flipprx.one/cold-signer)).
 
 ---
 
 ## Official Links
 
-- **FLIPPRX ONE Web App:** [flipprx.one](https://flipprx.one)
-- **About FLIPPRX ONE:** [flipprx.one/about](https://flipprx.one/about)
-- **Security & Audits Trust Center:** [flipprx.one/audits](https://flipprx.one/audits)
-- **Browser Extension (Chromium):** [flipprx.one/extension](https://flipprx.one/extension)
-- **Android Mobile App:** [flipprx.one/fone](https://flipprx.one/fone) · [Mobile Documentation](https://github.com/cryptoprx/fone-mobile)
+- **FLIPPRX ONE Wallet Web App:** [https://www.flipprx.one](https://www.flipprx.one/)
+- **About FLIPPRX ONE Wallet:** [www.flipprx.one/about](https://www.flipprx.one/about)
+- **Ecosystem Whitepaper:** [www.flipprx.one/docs](https://www.flipprx.one/docs)
+- **Proof of Flip v2 Timed Vaults:** [www.flipprx.one/locks](https://www.flipprx.one/locks)
+- **XRPL NFT Marketplace & Launchpad:** [www.flipprx.one/market](https://www.flipprx.one/market) · [www.flipprx.one/market/launchpad](https://www.flipprx.one/market/launchpad)
+- **Security & Audits Trust Center:** [www.flipprx.one/audits](https://www.flipprx.one/audits)
+- **Browser Extension (Chromium):** [www.flipprx.one/extension](https://www.flipprx.one/extension)
+- **Android Mobile App:** [www.flipprx.one/fone](https://www.flipprx.one/fone) · [Mobile Documentation](https://github.com/cryptoprx/fone-mobile)
 - **Ecosystem Portal:** [flipprx.xyz](https://flipprx.xyz)
 - **Built by CROAKWORKS:** [croak.work](https://croak.work)
-- **X (FLIPPRX / fONE):** [@_FLIPPRX_](https://x.com/_FLIPPRX_) · **X (CROAKWORKS):** [@croakworks](https://x.com/croakworks)
+- **X (fONE Wallet / FLIPPRX):** [@fONEwallet](https://x.com/fONEwallet) · [@_FLIPPRX_](https://x.com/_FLIPPRX_) · **X (CROAKWORKS):** [@croakworks](https://x.com/croakworks)
 - **Telegram Community:** [t.me/fonewallet](https://t.me/fonewallet)
 - **Support Email:** `admin@croak.work`
 
