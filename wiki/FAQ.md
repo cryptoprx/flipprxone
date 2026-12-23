@@ -121,6 +121,6 @@ XRPL protocol rules require a **1.0 XRP Base Reserve** to activate an account, p
 ## Support
 
 - **Telegram Community:** [t.me/fonewallet](https://t.me/fonewallet)
-- **X Updates:** [@_FLIPPRX_](https://x.com/_FLIPPRX_) · [@croakworks](https://x.com/croakworks)
-- **Security Trust Center:** [flipprx.one/audits](https://flipprx.one/audits)
+- **X Updates:** [@fONEwallet](https://x.com/fONEwallet) · [@_FLIPPRX_](https://x.com/_FLIPPRX_) · [@croakworks](https://x.com/croakworks)
+- **Security Trust Center:** [www.flipprx.one/audits](https://www.flipprx.one/audits)
 - **Direct Support Email:** `admin@croak.work`

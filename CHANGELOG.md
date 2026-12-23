@@ -150,4 +150,4 @@ All notable user-facing updates to **FLIPPRX ONE (fONE Wallet)** by **CROAKWORKS
 
 ---
 
-**Launch FLIPPRX ONE:** [https://flipprx.one](https://flipprx.one) • **Trust Center:** [https://flipprx.one/audits](https://flipprx.one/audits) • **Support:** `admin@croak.work`
+**Launch FLIPPRX ONE Wallet:** [https://www.flipprx.one](https://www.flipprx.one/) • **Trust Center:** [https://www.flipprx.one/audits](https://www.flipprx.one/audits) • **Support:** `admin@croak.work`
